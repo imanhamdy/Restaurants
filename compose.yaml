@@ -5,7 +5,7 @@ services:
     # Si la variable DOCKER_IMAGE est définie → utilise sa valeur
     # Sinon → utilise 'imanhamdy/restaurant-api:latest'
     # Le pipeline CI/CD injectera DOCKER_IMAGE avec le bon tag
-    image: imanhamdy/restaurant-api:sha-5cfd19c
+    image: imanhamdy/restaurant-api:sha-191efa4
     environment:
       - ConnectionStrings__RestaurantsDb=${DB_CONNECTION_STRING}
       - BlobStorage__ConnectionString=${BLOB_CONNECTION_STRING}
@@ -61,7 +61,7 @@ services:
     # Si la variable DOCKER_IMAGE est définie → utilise sa valeur
     # Sinon → utilise 'imanhamdy/restaurant-api:latest'
     # Le pipeline CI/CD injectera DOCKER_IMAGE avec le bon tag
-    image: imanhamdy/restaurant-api:sha-5cfd19c
+    image: imanhamdy/restaurant-api:sha-191efa4
     environment:
       - ConnectionStrings__RestaurantsDb=${DB_CONNECTION_STRING}
       - BlobStorage__ConnectionString=${BLOB_CONNECTION_STRING}
